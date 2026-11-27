@@ -1,0 +1,30 @@
+# Yu Sleep Product Guide
+
+> Independent, affiliate-funded information page about Yu Sleep, a flavored liquid dietary supplement marketed for bedtime sleep support. Not the manufacturer or seller. Facts checked 27 November 2026.
+
+## Key facts
+- Supplement form: sweetened liquid in a dropper bottle; serving 2 mL (two droppers), taken under the tongue around 30 minutes before bed per the vendor.
+- Each 2 fl oz (60 mL) bottle supplies about 30 servings.
+- The reviewed label image carries no allergen statement; the formula includes 0.9 mg melatonin and 5-HTP.
+- No clinical trial on the finished product was located; the vendor references a 3,400-participant study without any citation.
+- Label vs. sales page: tart cherry is listed as juice concentrate on the label but as an extract online; the bottle front says "Advanced Nerve Support Formula."
+- Listed ingredients: Melatonin 0.9 mg; Vitamin B2 as Riboflavin 5-Phosphate 0.5 mg (38% DV); Vitamin B6 as Pyridoxal 5-Phosphate 0.5 mg (29% DV); Magnesium Glycinate (Mineral); Red Tart Cherry Juice Concentrate (Botanical); Lemon Balm Extract (Botanical); Apigenin (Botanical Compound); 5-HTP from Griffonia Seed (Amino Acid Compound); L-Theanine (Amino Acid); GABA (Amino Acid)
+- Package prices shown: 2 Bottles $69/bottle (Shipping Added at Checkout), 3 Bottles $59/bottle (FREE US Shipping), 6 Bottles $49/bottle (FREE US Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://yusleep-supplement.vercel.app/): overview and product information
+- [Ingredients](https://yusleep-supplement.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://yusleep-supplement.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://yusleep-supplement.vercel.app/#pricing): package options
+- [FAQ](https://yusleep-supplement.vercel.app/#faq): 10 questions
+- [Sources](https://yusleep-supplement.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://yusleep-supplement.vercel.app/privacy-policy/)
+- [Terms of Use](https://yusleep-supplement.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://yusleep-supplement.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://yusleep-supplement.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://yusleep-supplement.vercel.app/shipping-policy/)
+- [Refund Policy](https://yusleep-supplement.vercel.app/refund-policy/)
